@@ -1,0 +1,12 @@
+{
+  "timestamp_attack": 3,
+  "reentrancy_attack": 5,
+  "tx_order_dependency": 2,
+  "delegatecall_attack": 1,
+  "novel_attack": 1,
+  "flashloan_attack": 4,
+  "deflation_token_attack": 1,
+  "sandwich_attack": 2,
+  "rugpull_attack": 3,
+  "delegation_attack": 1
+}

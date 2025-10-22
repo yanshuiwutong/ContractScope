@@ -1,0 +1,58 @@
+@import './base.css';
+
+#app {
+  height: 100%;
+}
+
+:root {
+  /*#7e57c2*/
+  --nav-bar-background-color: #24336c;
+  /*#e1bee7*/
+  --right-panel-background-color: #4979de;
+  /*#f3e5f5*/
+  --main-background-color: #e5e9f3;
+  /*#9575cd*/
+  --left-panel-background-color: #24336c;
+}
+
+.header-1 {
+  font-size: 2.4rem;
+  color: var(--color-heading);
+  font-weight: bold;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+  position: relative;
+}
+
+.header-2 {
+  font-size: 2rem;
+  color: var(--color-heading);
+  font-weight: bold;
+  margin-top: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.header-3 {
+  font-size: 1.8rem;
+  color: var(--color-heading);
+  font-weight: bold;
+  margin-top: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.header-4 {
+  font-size: 1.6rem;
+  color: var(--color-heading);
+  font-weight: bold;
+  margin-top: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+p {
+  font-size: 1.2rem;
+  font-weight: normal;
+  line-height: 1.6;
+  color: var(--color-text);
+  margin-top: 1rem;
+  margin-bottom: 1.5rem;
+}

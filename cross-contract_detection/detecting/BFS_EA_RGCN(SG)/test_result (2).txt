@@ -1,0 +1,64 @@
+exp-0 acc: 0.911111  precesion: 1.000000  recall: 0.777778  f1_score: 0.875000 auc: 0.938272
+
+exp-1 acc: 0.888889  precesion: 1.000000  recall: 0.814815  f1_score: 0.897959 auc: 0.929012
+
+exp-2 acc: 0.911111  precesion: 1.000000  recall: 0.809524  f1_score: 0.894737 auc: 0.878968
+
+exp-3 acc: 0.888889  precesion: 1.000000  recall: 0.705882  f1_score: 0.827586 auc: 0.829832
+
+exp-4 acc: 0.888889  precesion: 1.000000  recall: 0.800000  f1_score: 0.888889 auc: 0.950000
+
+exp-5 acc: 1.000000  precesion: 1.000000  recall: 1.000000  f1_score: 1.000000 auc: 1.000000
+
+exp-6 acc: 0.733333  precesion: 0.846154  recall: 0.523810  f1_score: 0.647059 auc: 0.746032
+
+exp-7 acc: 0.911111  precesion: 1.000000  recall: 0.809524  f1_score: 0.894737 auc: 0.876984
+
+exp-8 acc: 0.955556  precesion: 0.947368  recall: 0.947368  f1_score: 0.947368 auc: 0.955466
+
+exp-9 acc: 0.911111  precesion: 1.000000  recall: 0.809524  f1_score: 0.894737 auc: 0.992063
+
+exp-10 acc: 0.866667  precesion: 0.933333  recall: 0.736842  f1_score: 0.823529 auc: 0.873482
+
+exp-11 acc: 0.822222  precesion: 0.909091  recall: 0.588235  f1_score: 0.714286 auc: 0.850840
+
+exp-12 acc: 0.822222  precesion: 0.933333  recall: 0.666667  f1_score: 0.777778 auc: 0.876984
+
+exp-13 acc: 0.844444  precesion: 0.900000  recall: 0.782609  f1_score: 0.837209 auc: 0.917984
+
+exp-14 acc: 0.888889  precesion: 0.954545  recall: 0.840000  f1_score: 0.893617 auc: 0.928000
+
+exp-15 acc: 0.933333  precesion: 1.000000  recall: 0.875000  f1_score: 0.933333 auc: 0.936508
+
+exp-16 acc: 0.933333  precesion: 0.920000  recall: 0.958333  f1_score: 0.938776 auc: 0.980159
+
+exp-17 acc: 0.933333  precesion: 1.000000  recall: 0.869565  f1_score: 0.930233 auc: 0.956522
+
+exp-18 acc: 0.888889  precesion: 0.954545  recall: 0.840000  f1_score: 0.893617 auc: 0.927000
+
+exp-19 acc: 0.911111  precesion: 1.000000  recall: 0.800000  f1_score: 0.888889 auc: 0.914000
+
+exp-20 acc: 0.888889  precesion: 1.000000  recall: 0.705882  f1_score: 0.827586 auc: 0.860294
+
+exp-21 acc: 0.888889  precesion: 1.000000  recall: 0.722222  f1_score: 0.838710 auc: 0.883745
+
+exp-22 acc: 0.933333  precesion: 1.000000  recall: 0.823529  f1_score: 0.903226 auc: 0.930672
+
+exp-23 acc: 0.933333  precesion: 1.000000  recall: 0.869565  f1_score: 0.930233 auc: 0.988142
+
+exp-24 acc: 0.933333  precesion: 0.947368  recall: 0.900000  f1_score: 0.923077 auc: 0.970000
+
+exp-25 acc: 0.955556  precesion: 1.000000  recall: 0.904762  f1_score: 0.950000 auc: 0.956349
+
+exp-26 acc: 0.844444  precesion: 1.000000  recall: 0.720000  f1_score: 0.837209 auc: 0.850000
+
+exp-27 acc: 0.933333  precesion: 1.000000  recall: 0.785714  f1_score: 0.880000 auc: 0.888249
+
+exp-28 acc: 0.933333  precesion: 1.000000  recall: 0.857143  f1_score: 0.923077 auc: 0.952381
+
+exp-29 acc: 0.911111  precesion: 1.000000  recall: 0.809524  f1_score: 0.894737 auc: 0.975198
+
+ave_acc: 0.900000  ave_precesion: 0.974858  ave_recall: 0.801794  ave_f1_score: 0.876906 ave_auc: 0.917105
+
+var_acc: 0.002461  var_precesion: 0.001598  var_recall: 0.010154  var_f1_score: 0.004904 var_auc: 0.003116
+
